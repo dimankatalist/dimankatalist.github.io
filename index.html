@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Дмитрий — Full Stack Developer</title>
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background:#0a0a0a; color:#fff; }
+.hero { min-height:100vh; display:flex; align-items:center; justify-content:center; text-align:center; padding:2rem; }
+h1 { font-size:clamp(2.5rem,8vw,5rem); font-weight:700; letter-spacing:-2px; margin-bottom:1rem; background:linear-gradient(135deg,#fff 0%,#888 100%); -webkit-background-clip:text; -webkit-text-fill-color:transparent; }
+.sub { font-size:clamp(1rem,3vw,1.3rem); color:#888; max-width:600px; line-height:1.6; margin:0 auto 2.5rem; }
+.tags { display:flex; flex-wrap:wrap; gap:10px; justify-content:center; margin-bottom:3rem; }
+.tag { padding:6px 16px; border:1px solid #333; border-radius:20px; font-size:0.85rem; color:#aaa; }
+.cta { display:inline-block; padding:14px 36px; background:#fff; color:#000; border-radius:6px; text-decoration:none; font-weight:600; transition:opacity 0.2s; }
+.cta:hover { opacity:0.85; }
+.section { padding:6rem 2rem; max-width:900px; margin:0 auto; }
+.section h2 { font-size:2rem; font-weight:600; margin-bottom:3rem; }
+.cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:20px; }
+.card { background:#111; border:1px solid #222; border-radius:12px; padding:1.5rem; }
+.card .icon { font-size:1.8rem; margin-bottom:1rem; }
+.card h3 { font-size:1.1rem; margin-bottom:0.5rem; }
+.card p { color:#666; font-size:0.9rem; line-height:1.5; }
+footer { text-align:center; padding:3rem; color:#444; font-size:0.85rem; border-top:1px solid #111; }
+footer a { color:#555; }
+</style>
+</head>
+<body>
+<section class="hero">
+  <div>
+    <h1>Дмитрий</h1>
+    <p class="sub">Full Stack Developer & DevOps Engineer. Строю веб-приложения, автоматизирую процессы, запускаю AI-агентов.</p>
+    <div class="tags">
+      <span class="tag">Python</span>
+      <span class="tag">PHP / Laravel</span>
+      <span class="tag">Bitrix24</span>
+      <span class="tag">Ubuntu Server</span>
+      <span class="tag">AI Agents</span>
+      <span class="tag">OpenClaw</span>
+    </div>
+    <a href="https://github.com/dimankatalist" class="cta">GitHub →</a>
+  </div>
+</section>
+
+<div style="border-top:1px solid #111">
+<div class="section">
+  <h2>Что делаю</h2>
+  <div class="cards">
+    <div class="card">
+      <div class="icon">⚙️</div>
+      <h3>Backend разработка</h3>
+      <p>Python, PHP, Laravel. REST API, очереди, интеграции. Битрикс от модулей до REST.</p>
+    </div>
+    <div class="card">
+      <div class="icon">🖥️</div>
+      <h3>DevOps & серверы</h3>
+      <p>Ubuntu, nginx, MySQL, Redis, Docker, systemd. Настройка, мониторинг, автоматизация.</p>
+    </div>
+    <div class="card">
+      <div class="icon">🤖</div>
+      <h3>AI агенты</h3>
+      <p>Фабрика агентов на OpenClaw. Telegram-боты с LLM. Автоматизация рутины через AI.</p>
+    </div>
+  </div>
+</div>
+</div>
+
+<footer>
+  © 2026 Дмитрий · <a href="https://github.com/dimankatalist">github.com/dimankatalist</a>
+</footer>
+</body>
+</html>
